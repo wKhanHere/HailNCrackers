@@ -1,0 +1,13 @@
+{
+  "itemGroup.hailncrackers": "Example Mod Tab",
+  "block.hailncrackers.example_block": "Example Block",
+  "item.hailncrackers.example_item": "Example Item",
+
+  "hailncrackers.configuration.title": "Hail 'n Crackers Configs",
+  "hailncrackers.configuration.section.hailncrackers.common.toml": "Hail 'n Crackers Configs",
+  "hailncrackers.configuration.section.hailncrackers.common.toml.title": "Hail 'n Crackers Configs",
+  "hailncrackers.configuration.items": "Item List",
+  "hailncrackers.configuration.logDirtBlock": "Log Dirt Block",
+  "hailncrackers.configuration.magicNumberIntroduction": "Magic Number Text",
+  "hailncrackers.configuration.magicNumber": "Magic Number"
+}
