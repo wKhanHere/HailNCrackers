@@ -1,17 +1,24 @@
 package net.monarch.hailncrackers.common.block;
 
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.material.MapColor;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.monarch.hailncrackers.HailNCrackers;
 
 public class ModBlocks {
-
-    // Create a Deferred Register to hold Blocks which will all be registered under the "hailncrackers" namespace
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(HailNCrackers.MODID);
 
-    // Creates a new Block with the id "hailncrackers:example_block", combining the namespace and path
-    public static final DeferredBlock<Block> EXAMPLE_BLOCK = BLOCKS
-            .registerSimpleBlock("example_block", p -> p.mapColor(MapColor.STONE));
+    public static final DeferredBlock<Block> GLACITE_BLOCK;
+
+    static {
+        GLACITE_BLOCK = BLOCKS.registerSimpleBlock("glacite_block",
+                _ -> BlockBehaviour.Properties.ofFullCopy(Blocks.BLUE_ICE));
+    }
+
+    public static void register(IEventBus modEventBus) {
+        BLOCKS.register(modEventBus);
+    }
 }
